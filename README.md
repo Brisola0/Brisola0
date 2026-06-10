@@ -1,6 +1,8 @@
 # < Hello World! /> 👩‍💻
 
-Estudante de tecnologia focada em desenvolvimento, dados e inteligência artificial.
+## Giovanna Brisola 
+
+Estudante de tecnologia com foco em desenvolvimento de sistemas, dados e inteligência artificial.
 
 ## 🚀 Tech Stack
 - Python

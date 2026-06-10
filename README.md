@@ -1,16 +1,21 @@
-## Hi there 👋
+# < Hello World! /> 👩‍💻
 
-<!--
-**Brisola0/Brisola0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de tecnologia focada em desenvolvimento, dados e inteligência artificial.
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
+- Python
+- SQL
+- Git & GitHub
+- Java
+- MySQL
+- VS Code 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Atualmente aprendendo
+- Full Stack Development
+- Data & AI
+- Automação
+- Banco de Dados
+
+## 🔗 Links
+- LinkedIn: https://www.linkedin.com/in/giovanna-aparecida-brisola-2432b3207?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+- GitHub: https://github.com/Brisola0
